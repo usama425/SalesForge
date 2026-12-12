@@ -1,0 +1,273 @@
+{
+ "actions": [],
+ "allow_rename": 0,
+ "autoname": "format:DAY-{sales_rep}-{log_date}",
+ "creation": "2026-12-12 21:00:00.000000",
+ "doctype": "DocType",
+ "editable_grid": 1,
+ "engine": "InnoDB",
+ "field_order": [
+  "sales_rep",
+  "log_date",
+  "status",
+  "cb_1",
+  "start_time",
+  "start_latitude",
+  "start_longitude",
+  "start_odometer",
+  "cb_2",
+  "end_time",
+  "end_latitude",
+  "end_longitude",
+  "end_odometer",
+  "summary_section",
+  "planned_visits",
+  "visits",
+  "productive_visits",
+  "cb_3",
+  "order_value",
+  "collections",
+  "currency",
+  "cb_4",
+  "gps_km",
+  "odometer_km",
+  "claim_km",
+  "travel_claim"
+ ],
+ "fields": [
+  {
+   "fieldname": "sales_rep",
+   "fieldtype": "Link",
+   "label": "Sales Rep",
+   "options": "SFA Sales Rep",
+   "reqd": 1,
+   "in_list_view": 1,
+   "in_standard_filter": 1
+  },
+  {
+   "fieldname": "log_date",
+   "fieldtype": "Date",
+   "label": "Log Date",
+   "reqd": 1,
+   "in_list_view": 1,
+   "in_standard_filter": 1
+  },
+  {
+   "fieldname": "status",
+   "fieldtype": "Select",
+   "label": "Status",
+   "options": "Open\nClosed",
+   "default": "Open",
+   "read_only": 1,
+   "in_list_view": 1,
+   "in_standard_filter": 1,
+   "bold": 1
+  },
+  {
+   "fieldname": "cb_1",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "start_time",
+   "fieldtype": "Datetime",
+   "label": "Start Time",
+   "read_only": 1
+  },
+  {
+   "fieldname": "start_latitude",
+   "fieldtype": "Float",
+   "label": "Start Latitude",
+   "precision": "6",
+   "read_only": 1
+  },
+  {
+   "fieldname": "start_longitude",
+   "fieldtype": "Float",
+   "label": "Start Longitude",
+   "precision": "6",
+   "read_only": 1
+  },
+  {
+   "fieldname": "start_odometer",
+   "fieldtype": "Float",
+   "label": "Start Odometer",
+   "precision": "1"
+  },
+  {
+   "fieldname": "cb_2",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "end_time",
+   "fieldtype": "Datetime",
+   "label": "End Time",
+   "read_only": 1
+  },
+  {
+   "fieldname": "end_latitude",
+   "fieldtype": "Float",
+   "label": "End Latitude",
+   "precision": "6",
+   "read_only": 1
+  },
+  {
+   "fieldname": "end_longitude",
+   "fieldtype": "Float",
+   "label": "End Longitude",
+   "precision": "6",
+   "read_only": 1
+  },
+  {
+   "fieldname": "end_odometer",
+   "fieldtype": "Float",
+   "label": "End Odometer",
+   "precision": "1"
+  },
+  {
+   "fieldname": "summary_section",
+   "fieldtype": "Section Break",
+   "label": "Summary"
+  },
+  {
+   "fieldname": "planned_visits",
+   "fieldtype": "Int",
+   "label": "Planned Visits",
+   "read_only": 1
+  },
+  {
+   "fieldname": "visits",
+   "fieldtype": "Int",
+   "label": "Visits",
+   "read_only": 1
+  },
+  {
+   "fieldname": "productive_visits",
+   "fieldtype": "Int",
+   "label": "Productive Visits",
+   "read_only": 1
+  },
+  {
+   "fieldname": "cb_3",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "order_value",
+   "fieldtype": "Currency",
+   "label": "Order Value",
+   "options": "currency",
+   "read_only": 1
+  },
+  {
+   "fieldname": "collections",
+   "fieldtype": "Currency",
+   "label": "Collections",
+   "options": "currency",
+   "read_only": 1
+  },
+  {
+   "fieldname": "currency",
+   "fieldtype": "Link",
+   "label": "Currency",
+   "options": "Currency",
+   "hidden": 1
+  },
+  {
+   "fieldname": "cb_4",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "gps_km",
+   "fieldtype": "Float",
+   "label": "GPS Distance (km)",
+   "precision": "2",
+   "read_only": 1
+  },
+  {
+   "fieldname": "odometer_km",
+   "fieldtype": "Float",
+   "label": "Odometer Distance (km)",
+   "precision": "1",
+   "read_only": 1
+  },
+  {
+   "fieldname": "claim_km",
+   "fieldtype": "Float",
+   "label": "Km to Claim",
+   "precision": "1",
+   "read_only": 1
+  },
+  {
+   "fieldname": "travel_claim",
+   "fieldtype": "Link",
+   "label": "Travel Claim",
+   "options": "SFA Travel Claim",
+   "read_only": 1
+  }
+ ],
+ "index_web_pages_for_search": 1,
+ "links": [],
+ "modified": "2026-12-12 21:00:00.000000",
+ "modified_by": "Administrator",
+ "module": "SFA Visits",
+ "name": "SFA Day Log",
+ "owner": "Administrator",
+ "permissions": [
+  {
+   "role": "System Manager",
+   "read": 1,
+   "report": 1,
+   "export": 1,
+   "print": 1,
+   "email": 1,
+   "share": 1,
+   "write": 1,
+   "create": 1,
+   "delete": 1
+  },
+  {
+   "role": "SFA Manager",
+   "read": 1,
+   "report": 1,
+   "export": 1,
+   "print": 1,
+   "email": 1,
+   "share": 1,
+   "write": 1,
+   "create": 1,
+   "delete": 1
+  },
+  {
+   "role": "SFA Supervisor",
+   "read": 1,
+   "report": 1,
+   "export": 1,
+   "print": 1,
+   "email": 1,
+   "share": 1,
+   "write": 1,
+   "create": 1
+  },
+  {
+   "role": "SFA Sales Rep",
+   "read": 1,
+   "report": 1,
+   "export": 1,
+   "print": 1,
+   "email": 1,
+   "share": 1,
+   "write": 1,
+   "create": 1
+  },
+  {
+   "role": "SFA Analyst",
+   "read": 1,
+   "report": 1,
+   "print": 1,
+   "email": 1
+  }
+ ],
+ "sort_field": "log_date",
+ "sort_order": "DESC",
+ "states": [],
+ "track_changes": 1
+}

@@ -1,0 +1,92 @@
+{
+ "actions": [],
+ "allow_rename": 0,
+ "creation": "2026-12-12 21:00:00.000000",
+ "doctype": "DocType",
+ "editable_grid": 1,
+ "engine": "InnoDB",
+ "field_order": [
+  "day_log",
+  "log_date",
+  "visits",
+  "claim_km",
+  "mileage",
+  "allowance",
+  "other_expenses",
+  "note"
+ ],
+ "fields": [
+  {
+   "fieldname": "day_log",
+   "fieldtype": "Link",
+   "label": "Day Log",
+   "options": "SFA Day Log",
+   "in_list_view": 1,
+   "columns": 2
+  },
+  {
+   "fieldname": "log_date",
+   "fieldtype": "Date",
+   "label": "Log Date",
+   "in_list_view": 1,
+   "columns": 2
+  },
+  {
+   "fieldname": "visits",
+   "fieldtype": "Int",
+   "label": "Visits",
+   "in_list_view": 1,
+   "columns": 1
+  },
+  {
+   "fieldname": "claim_km",
+   "fieldtype": "Float",
+   "label": "Km",
+   "precision": "1",
+   "in_list_view": 1,
+   "columns": 1
+  },
+  {
+   "fieldname": "mileage",
+   "fieldtype": "Currency",
+   "label": "Mileage",
+   "options": "currency",
+   "in_list_view": 1,
+   "columns": 1
+  },
+  {
+   "fieldname": "allowance",
+   "fieldtype": "Currency",
+   "label": "Allowance",
+   "options": "currency",
+   "in_list_view": 1,
+   "columns": 1
+  },
+  {
+   "fieldname": "other_expenses",
+   "fieldtype": "Currency",
+   "label": "Other",
+   "options": "currency",
+   "in_list_view": 1,
+   "columns": 1
+  },
+  {
+   "fieldname": "note",
+   "fieldtype": "Data",
+   "label": "Note",
+   "columns": 1
+  }
+ ],
+ "index_web_pages_for_search": 1,
+ "istable": 1,
+ "links": [],
+ "modified": "2026-12-12 21:00:00.000000",
+ "modified_by": "Administrator",
+ "module": "SFA Targets",
+ "name": "SFA Travel Claim Day",
+ "owner": "Administrator",
+ "permissions": [],
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "states": []
+}
