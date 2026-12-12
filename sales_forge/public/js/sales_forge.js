@@ -71,3 +71,10 @@ sales_forge.table = (columns, rows, empty) => {
 // Leaflet is global on v14/v15 desks and loaded on demand from v16
 sales_forge.with_leaflet = () =>
 	window.L ? Promise.resolve() : new Promise((resolve) => frappe.require(["leaflet.bundle.js", "leaflet.bundle.css"], resolve));
+
+// map tiles: frappe.utils.map_defaults is {tiles: url, options} up to v15 and {tiles: {default_tile}} from v16
+sales_forge.tiles = () => {
+	const d = frappe.utils.map_defaults || {};
+	if (d.tiles && d.tiles.default_tile) return L.tileLayer(d.tiles.default_tile.url, d.tiles.default_tile.options);
+	return L.tileLayer(typeof d.tiles === "string" ? d.tiles : "https://tile.openstreetmap.org/{z}/{x}/{y}.png", d.options || { attribution: "&copy; OpenStreetMap contributors" });
+};

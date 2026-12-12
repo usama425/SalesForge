@@ -1,0 +1,179 @@
+{
+ "actions": [],
+ "allow_rename": 0,
+ "autoname": "field:plan_name",
+ "creation": "2026-12-12 21:00:00.000000",
+ "doctype": "DocType",
+ "editable_grid": 1,
+ "engine": "InnoDB",
+ "field_order": [
+  "plan_name",
+  "base_amount",
+  "currency",
+  "is_active",
+  "cb_1",
+  "accelerator",
+  "cap_pct",
+  "min_strike_rate",
+  "weights_section",
+  "weight_revenue",
+  "weight_visits",
+  "cb_2",
+  "weight_new_outlets",
+  "weight_collection",
+  "slabs_section",
+  "slabs"
+ ],
+ "fields": [
+  {
+   "fieldname": "plan_name",
+   "fieldtype": "Data",
+   "label": "Plan Name",
+   "reqd": 1,
+   "unique": 1,
+   "bold": 1,
+   "in_list_view": 1
+  },
+  {
+   "fieldname": "base_amount",
+   "fieldtype": "Currency",
+   "label": "Base Amount",
+   "options": "currency",
+   "reqd": 1,
+   "description": "Paid in full at the 100% payout slab."
+  },
+  {
+   "fieldname": "currency",
+   "fieldtype": "Link",
+   "label": "Currency",
+   "options": "Currency",
+   "hidden": 1
+  },
+  {
+   "fieldname": "is_active",
+   "fieldtype": "Check",
+   "label": "Active",
+   "default": "1"
+  },
+  {
+   "fieldname": "cb_1",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "accelerator",
+   "fieldtype": "Float",
+   "label": "Accelerator",
+   "default": "0",
+   "description": "Extra payout points for each achievement point above 100."
+  },
+  {
+   "fieldname": "cap_pct",
+   "fieldtype": "Percent",
+   "label": "Payout Cap (% of Base)",
+   "description": "0: no cap."
+  },
+  {
+   "fieldname": "min_strike_rate",
+   "fieldtype": "Percent",
+   "label": "Gate: Minimum Strike Rate",
+   "description": "Below this strike rate nothing is paid."
+  },
+  {
+   "fieldname": "weights_section",
+   "fieldtype": "Section Break",
+   "label": "KPI Weights"
+  },
+  {
+   "fieldname": "weight_revenue",
+   "fieldtype": "Float",
+   "label": "Revenue",
+   "default": "60"
+  },
+  {
+   "fieldname": "weight_visits",
+   "fieldtype": "Float",
+   "label": "Visits",
+   "default": "20"
+  },
+  {
+   "fieldname": "cb_2",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "weight_new_outlets",
+   "fieldtype": "Float",
+   "label": "New Outlets",
+   "default": "10"
+  },
+  {
+   "fieldname": "weight_collection",
+   "fieldtype": "Float",
+   "label": "Collections",
+   "default": "10"
+  },
+  {
+   "fieldname": "slabs_section",
+   "fieldtype": "Section Break",
+   "label": "Payout Slabs"
+  },
+  {
+   "fieldname": "slabs",
+   "fieldtype": "Table",
+   "label": "Slabs",
+   "options": "SFA Incentive Slab",
+   "reqd": 1
+  }
+ ],
+ "index_web_pages_for_search": 1,
+ "links": [],
+ "modified": "2026-12-12 21:00:00.000000",
+ "modified_by": "Administrator",
+ "module": "SFA Targets",
+ "name": "SFA Incentive Plan",
+ "naming_rule": "By fieldname",
+ "owner": "Administrator",
+ "permissions": [
+  {
+   "role": "System Manager",
+   "read": 1,
+   "report": 1,
+   "export": 1,
+   "print": 1,
+   "email": 1,
+   "share": 1,
+   "write": 1,
+   "create": 1,
+   "delete": 1
+  },
+  {
+   "role": "SFA Manager",
+   "read": 1,
+   "report": 1,
+   "export": 1,
+   "print": 1,
+   "email": 1,
+   "share": 1,
+   "write": 1,
+   "create": 1,
+   "delete": 1
+  },
+  {
+   "role": "SFA Supervisor",
+   "read": 1,
+   "report": 1,
+   "print": 1,
+   "email": 1
+  },
+  {
+   "role": "SFA Analyst",
+   "read": 1,
+   "report": 1,
+   "print": 1,
+   "email": 1
+  }
+ ],
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "states": [],
+ "track_changes": 1
+}
