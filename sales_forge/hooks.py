@@ -25,3 +25,8 @@ after_install = "sales_forge.install.after_install"
 after_migrate = "sales_forge.install.after_migrate"
 before_uninstall = "sales_forge.install.before_uninstall"
 before_tests = "sales_forge.install.before_tests"
+
+scheduler_events = {
+	# journey plans for the week ahead, stale visits, targets and outlet activity
+	"daily": ["sales_forge.tasks.daily"],
+}
