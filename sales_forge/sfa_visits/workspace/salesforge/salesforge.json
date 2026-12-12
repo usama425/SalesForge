@@ -1,0 +1,481 @@
+{
+ "charts": [
+  {
+   "chart_name": "SFA Visits per Day",
+   "label": "Visits per Day"
+  },
+  {
+   "chart_name": "SFA Visits by Outcome",
+   "label": "Visits by Outcome"
+  },
+  {
+   "chart_name": "SFA Field Order Value",
+   "label": "Field Order Value"
+  },
+  {
+   "chart_name": "SFA Collections",
+   "label": "Collections"
+  }
+ ],
+ "content": "[{\"id\": \"sfw0000000\", \"type\": \"header\", \"data\": {\"text\": \"<span class=\\\"h4\\\"><b>Today</b></span>\", \"col\": 12}}, {\"id\": \"sfw0000001\", \"type\": \"number_card\", \"data\": {\"number_card_name\": \"SFA Visits Today\", \"col\": 4}}, {\"id\": \"sfw0000002\", \"type\": \"number_card\", \"data\": {\"number_card_name\": \"SFA Open Visits\", \"col\": 4}}, {\"id\": \"sfw0000003\", \"type\": \"number_card\", \"data\": {\"number_card_name\": \"SFA Journey Plans Today\", \"col\": 4}}, {\"id\": \"sfw0000004\", \"type\": \"number_card\", \"data\": {\"number_card_name\": \"SFA Outlets to Approve\", \"col\": 4}}, {\"id\": \"sfw0000005\", \"type\": \"number_card\", \"data\": {\"number_card_name\": \"SFA Active Outlets\", \"col\": 4}}, {\"id\": \"sfw0000006\", \"type\": \"number_card\", \"data\": {\"number_card_name\": \"SFA Claims to Approve\", \"col\": 4}}, {\"id\": \"sfw0000007\", \"type\": \"spacer\", \"data\": {\"col\": 12}}, {\"id\": \"sfw0000008\", \"type\": \"shortcut\", \"data\": {\"shortcut_name\": \"Field App\", \"col\": 3}}, {\"id\": \"sfw0000009\", \"type\": \"shortcut\", \"data\": {\"shortcut_name\": \"Field Map\", \"col\": 3}}, {\"id\": \"sfw0000010\", \"type\": \"shortcut\", \"data\": {\"shortcut_name\": \"Leaderboard\", \"col\": 3}}, {\"id\": \"sfw0000011\", \"type\": \"shortcut\", \"data\": {\"shortcut_name\": \"Outlets\", \"col\": 3}}, {\"id\": \"sfw0000012\", \"type\": \"shortcut\", \"data\": {\"shortcut_name\": \"Beats\", \"col\": 3}}, {\"id\": \"sfw0000013\", \"type\": \"shortcut\", \"data\": {\"shortcut_name\": \"Visits\", \"col\": 3}}, {\"id\": \"sfw0000014\", \"type\": \"spacer\", \"data\": {\"col\": 12}}, {\"id\": \"sfw0000015\", \"type\": \"chart\", \"data\": {\"chart_name\": \"SFA Visits per Day\", \"col\": 6}}, {\"id\": \"sfw0000016\", \"type\": \"chart\", \"data\": {\"chart_name\": \"SFA Visits by Outcome\", \"col\": 6}}, {\"id\": \"sfw0000017\", \"type\": \"chart\", \"data\": {\"chart_name\": \"SFA Field Order Value\", \"col\": 6}}, {\"id\": \"sfw0000018\", \"type\": \"chart\", \"data\": {\"chart_name\": \"SFA Collections\", \"col\": 6}}, {\"id\": \"sfw0000019\", \"type\": \"spacer\", \"data\": {\"col\": 12}}, {\"id\": \"sfw0000020\", \"type\": \"header\", \"data\": {\"text\": \"<span class=\\\"h4\\\"><b>Reports and Masters</b></span>\", \"col\": 12}}, {\"id\": \"sfw0000021\", \"type\": \"card\", \"data\": {\"card_name\": \"Field\", \"col\": 4}}, {\"id\": \"sfw0000022\", \"type\": \"card\", \"data\": {\"card_name\": \"Planning\", \"col\": 4}}, {\"id\": \"sfw0000023\", \"type\": \"card\", \"data\": {\"card_name\": \"Orders and Cash\", \"col\": 4}}, {\"id\": \"sfw0000024\", \"type\": \"card\", \"data\": {\"card_name\": \"Targets and Pay\", \"col\": 4}}, {\"id\": \"sfw0000025\", \"type\": \"card\", \"data\": {\"card_name\": \"Setup\", \"col\": 4}}, {\"id\": \"sfw0000026\", \"type\": \"card\", \"data\": {\"card_name\": \"Reports\", \"col\": 4}}]",
+ "creation": "2026-12-12 21:00:00.000000",
+ "custom_blocks": [],
+ "docstatus": 0,
+ "doctype": "Workspace",
+ "for_user": "",
+ "hide_custom": 0,
+ "icon": "sell",
+ "idx": 0,
+ "indicator_color": "",
+ "is_hidden": 0,
+ "label": "SalesForge",
+ "links": [
+  {
+   "hidden": 0,
+   "is_query_report": 0,
+   "label": "Field",
+   "link_count": 4,
+   "link_type": "DocType",
+   "onboard": 0,
+   "type": "Card Break"
+  },
+  {
+   "hidden": 0,
+   "is_query_report": 0,
+   "label": "Field App",
+   "link_count": 0,
+   "link_to": "sfa-field",
+   "link_type": "Page",
+   "onboard": 0,
+   "type": "Link"
+  },
+  {
+   "hidden": 0,
+   "is_query_report": 0,
+   "label": "Visit",
+   "link_count": 0,
+   "link_to": "SFA Visit",
+   "link_type": "DocType",
+   "onboard": 0,
+   "type": "Link"
+  },
+  {
+   "hidden": 0,
+   "is_query_report": 0,
+   "label": "Day Log",
+   "link_count": 0,
+   "link_to": "SFA Day Log",
+   "link_type": "DocType",
+   "onboard": 0,
+   "type": "Link"
+  },
+  {
+   "hidden": 0,
+   "is_query_report": 0,
+   "label": "Field Map",
+   "link_count": 0,
+   "link_to": "sfa-map",
+   "link_type": "Page",
+   "onboard": 0,
+   "type": "Link"
+  },
+  {
+   "hidden": 0,
+   "is_query_report": 0,
+   "label": "Planning",
+   "link_count": 3,
+   "link_type": "DocType",
+   "onboard": 0,
+   "type": "Card Break"
+  },
+  {
+   "hidden": 0,
+   "is_query_report": 0,
+   "label": "Outlet",
+   "link_count": 0,
+   "link_to": "SFA Outlet",
+   "link_type": "DocType",
+   "onboard": 0,
+   "type": "Link"
+  },
+  {
+   "hidden": 0,
+   "is_query_report": 0,
+   "label": "Beat",
+   "link_count": 0,
+   "link_to": "SFA Beat",
+   "link_type": "DocType",
+   "onboard": 0,
+   "type": "Link"
+  },
+  {
+   "hidden": 0,
+   "is_query_report": 0,
+   "label": "Journey Plan",
+   "link_count": 0,
+   "link_to": "SFA Journey Plan",
+   "link_type": "DocType",
+   "onboard": 0,
+   "type": "Link"
+  },
+  {
+   "hidden": 0,
+   "is_query_report": 0,
+   "label": "Orders and Cash",
+   "link_count": 4,
+   "link_type": "DocType",
+   "onboard": 0,
+   "type": "Card Break"
+  },
+  {
+   "hidden": 0,
+   "is_query_report": 0,
+   "label": "Scheme",
+   "link_count": 0,
+   "link_to": "SFA Scheme",
+   "link_type": "DocType",
+   "onboard": 0,
+   "type": "Link"
+  },
+  {
+   "hidden": 0,
+   "is_query_report": 0,
+   "label": "Collection",
+   "link_count": 0,
+   "link_to": "SFA Collection",
+   "link_type": "DocType",
+   "onboard": 0,
+   "type": "Link"
+  },
+  {
+   "hidden": 0,
+   "is_query_report": 0,
+   "label": "Cash Deposit",
+   "link_count": 0,
+   "link_to": "SFA Cash Deposit",
+   "link_type": "DocType",
+   "onboard": 0,
+   "type": "Link"
+  },
+  {
+   "hidden": 0,
+   "is_query_report": 0,
+   "label": "Sales Order",
+   "link_count": 0,
+   "link_to": "Sales Order",
+   "link_type": "DocType",
+   "onboard": 0,
+   "type": "Link"
+  },
+  {
+   "hidden": 0,
+   "is_query_report": 0,
+   "label": "Targets and Pay",
+   "link_count": 5,
+   "link_type": "DocType",
+   "onboard": 0,
+   "type": "Card Break"
+  },
+  {
+   "hidden": 0,
+   "is_query_report": 0,
+   "label": "Target",
+   "link_count": 0,
+   "link_to": "SFA Target",
+   "link_type": "DocType",
+   "onboard": 0,
+   "type": "Link"
+  },
+  {
+   "hidden": 0,
+   "is_query_report": 0,
+   "label": "Incentive Plan",
+   "link_count": 0,
+   "link_to": "SFA Incentive Plan",
+   "link_type": "DocType",
+   "onboard": 0,
+   "type": "Link"
+  },
+  {
+   "hidden": 0,
+   "is_query_report": 0,
+   "label": "Incentive Statement",
+   "link_count": 0,
+   "link_to": "SFA Incentive Statement",
+   "link_type": "DocType",
+   "onboard": 0,
+   "type": "Link"
+  },
+  {
+   "hidden": 0,
+   "is_query_report": 0,
+   "label": "Travel Claim",
+   "link_count": 0,
+   "link_to": "SFA Travel Claim",
+   "link_type": "DocType",
+   "onboard": 0,
+   "type": "Link"
+  },
+  {
+   "hidden": 0,
+   "is_query_report": 0,
+   "label": "Leaderboard",
+   "link_count": 0,
+   "link_to": "sfa-leaderboard",
+   "link_type": "Page",
+   "onboard": 0,
+   "type": "Link"
+  },
+  {
+   "hidden": 0,
+   "is_query_report": 0,
+   "label": "Setup",
+   "link_count": 4,
+   "link_type": "DocType",
+   "onboard": 0,
+   "type": "Card Break"
+  },
+  {
+   "hidden": 0,
+   "is_query_report": 0,
+   "label": "SalesForge Settings",
+   "link_count": 0,
+   "link_to": "SalesForge Settings",
+   "link_type": "DocType",
+   "onboard": 0,
+   "type": "Link"
+  },
+  {
+   "hidden": 0,
+   "is_query_report": 0,
+   "label": "Sales Rep",
+   "link_count": 0,
+   "link_to": "SFA Sales Rep",
+   "link_type": "DocType",
+   "onboard": 0,
+   "type": "Link"
+  },
+  {
+   "hidden": 0,
+   "is_query_report": 0,
+   "label": "Outlet Class",
+   "link_count": 0,
+   "link_to": "SFA Outlet Class",
+   "link_type": "DocType",
+   "onboard": 0,
+   "type": "Link"
+  },
+  {
+   "hidden": 0,
+   "is_query_report": 0,
+   "label": "No Order Reason",
+   "link_count": 0,
+   "link_to": "SFA No Order Reason",
+   "link_type": "DocType",
+   "onboard": 0,
+   "type": "Link"
+  },
+  {
+   "hidden": 0,
+   "is_query_report": 0,
+   "label": "Reports",
+   "link_count": 9,
+   "link_type": "DocType",
+   "onboard": 0,
+   "type": "Card Break"
+  },
+  {
+   "hidden": 0,
+   "is_query_report": 1,
+   "label": "Beat Coverage",
+   "link_count": 0,
+   "link_to": "SFA Beat Coverage",
+   "link_type": "Report",
+   "onboard": 0,
+   "type": "Link"
+  },
+  {
+   "hidden": 0,
+   "is_query_report": 1,
+   "label": "Outlet Visit Compliance",
+   "link_count": 0,
+   "link_to": "SFA Outlet Visit Compliance",
+   "link_type": "Report",
+   "onboard": 0,
+   "type": "Link"
+  },
+  {
+   "hidden": 0,
+   "is_query_report": 1,
+   "label": "Unvisited Outlets",
+   "link_count": 0,
+   "link_to": "SFA Unvisited Outlets",
+   "link_type": "Report",
+   "onboard": 0,
+   "type": "Link"
+  },
+  {
+   "hidden": 0,
+   "is_query_report": 1,
+   "label": "Rep Productivity",
+   "link_count": 0,
+   "link_to": "SFA Rep Productivity",
+   "link_type": "Report",
+   "onboard": 0,
+   "type": "Link"
+  },
+  {
+   "hidden": 0,
+   "is_query_report": 1,
+   "label": "Geofence Exceptions",
+   "link_count": 0,
+   "link_to": "SFA Geofence Exceptions",
+   "link_type": "Report",
+   "onboard": 0,
+   "type": "Link"
+  },
+  {
+   "hidden": 0,
+   "is_query_report": 1,
+   "label": "Scheme Utilisation",
+   "link_count": 0,
+   "link_to": "SFA Scheme Utilisation",
+   "link_type": "Report",
+   "onboard": 0,
+   "type": "Link"
+  },
+  {
+   "hidden": 0,
+   "is_query_report": 1,
+   "label": "Collections Summary",
+   "link_count": 0,
+   "link_to": "SFA Collections Summary",
+   "link_type": "Report",
+   "onboard": 0,
+   "type": "Link"
+  },
+  {
+   "hidden": 0,
+   "is_query_report": 1,
+   "label": "Target vs Achievement",
+   "link_count": 0,
+   "link_to": "SFA Target vs Achievement",
+   "link_type": "Report",
+   "onboard": 0,
+   "type": "Link"
+  },
+  {
+   "hidden": 0,
+   "is_query_report": 1,
+   "label": "Travel Claims",
+   "link_count": 0,
+   "link_to": "SFA Travel Claims",
+   "link_type": "Report",
+   "onboard": 0,
+   "type": "Link"
+  }
+ ],
+ "modified": "2026-12-12 21:00:00.000000",
+ "modified_by": "Administrator",
+ "module": "SFA Visits",
+ "name": "SalesForge",
+ "number_cards": [
+  {
+   "label": "Visits Today",
+   "number_card_name": "SFA Visits Today"
+  },
+  {
+   "label": "Open Visits",
+   "number_card_name": "SFA Open Visits"
+  },
+  {
+   "label": "Journey Plans Today",
+   "number_card_name": "SFA Journey Plans Today"
+  },
+  {
+   "label": "Outlets to Approve",
+   "number_card_name": "SFA Outlets to Approve"
+  },
+  {
+   "label": "Active Outlets",
+   "number_card_name": "SFA Active Outlets"
+  },
+  {
+   "label": "Claims to Approve",
+   "number_card_name": "SFA Claims to Approve"
+  }
+ ],
+ "owner": "Administrator",
+ "parent_page": "",
+ "public": 1,
+ "quick_lists": [],
+ "roles": [
+  {
+   "role": "System Manager"
+  },
+  {
+   "role": "SFA Manager"
+  },
+  {
+   "role": "SFA Supervisor"
+  },
+  {
+   "role": "SFA Sales Rep"
+  },
+  {
+   "role": "SFA Analyst"
+  }
+ ],
+ "sequence_id": 27.0,
+ "shortcuts": [
+  {
+   "color": "Orange",
+   "doc_view": "",
+   "label": "Field App",
+   "link_to": "sfa-field",
+   "stats_filter": "",
+   "type": "Page"
+  },
+  {
+   "color": "Blue",
+   "doc_view": "",
+   "label": "Field Map",
+   "link_to": "sfa-map",
+   "stats_filter": "",
+   "type": "Page"
+  },
+  {
+   "color": "Green",
+   "doc_view": "",
+   "label": "Leaderboard",
+   "link_to": "sfa-leaderboard",
+   "stats_filter": "",
+   "type": "Page"
+  },
+  {
+   "color": "Purple",
+   "doc_view": "List",
+   "label": "Outlets",
+   "link_to": "SFA Outlet",
+   "stats_filter": "",
+   "type": "DocType"
+  },
+  {
+   "color": "Grey",
+   "doc_view": "List",
+   "label": "Beats",
+   "link_to": "SFA Beat",
+   "stats_filter": "",
+   "type": "DocType"
+  },
+  {
+   "color": "Red",
+   "doc_view": "List",
+   "label": "Visits",
+   "link_to": "SFA Visit",
+   "stats_filter": "",
+   "type": "DocType"
+  }
+ ],
+ "title": "SalesForge"
+}
