@@ -11,7 +11,7 @@ add_to_apps_screen = [
 		"name": "sales_forge",
 		"logo": "/assets/sales_forge/images/salesforge-logo.svg",
 		"title": "SalesForge",
-		"route": "/desk/salesforge",
+		"route": "/app/salesforge",
 		"has_permission": "sales_forge.utils.roles.has_app_permission",
 	}
 ]

@@ -1,7 +1,7 @@
 frappe.provide("sales_forge");
 
 // where the desk lives: /desk from Frappe v16, /app before
-sales_forge.desk = "/desk";
+sales_forge.desk = "/app";
 
 sales_forge.COLORS = {
 	Planned: "gray",
