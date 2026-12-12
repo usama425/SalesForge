@@ -1,0 +1,213 @@
+{
+ "actions": [],
+ "allow_rename": 0,
+ "autoname": "field:user",
+ "creation": "2026-12-12 21:00:00.000000",
+ "doctype": "DocType",
+ "editable_grid": 1,
+ "engine": "InnoDB",
+ "field_order": [
+  "rep_name",
+  "user",
+  "sales_person",
+  "cb_1",
+  "is_active",
+  "supervisor",
+  "territory",
+  "employee",
+  "field_section",
+  "van_sales",
+  "van_warehouse",
+  "cb_2",
+  "home_latitude",
+  "home_longitude",
+  "mileage_rate",
+  "currency",
+  "cash_section",
+  "cash_in_hand"
+ ],
+ "fields": [
+  {
+   "fieldname": "rep_name",
+   "fieldtype": "Data",
+   "label": "Rep Name",
+   "reqd": 1,
+   "bold": 1,
+   "in_list_view": 1
+  },
+  {
+   "fieldname": "user",
+   "fieldtype": "Link",
+   "label": "User",
+   "options": "User",
+   "reqd": 1,
+   "unique": 1,
+   "in_list_view": 1
+  },
+  {
+   "fieldname": "sales_person",
+   "fieldtype": "Link",
+   "label": "Sales Person",
+   "options": "Sales Person",
+   "description": "Orders and invoices carry this sales person in their sales team."
+  },
+  {
+   "fieldname": "cb_1",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "is_active",
+   "fieldtype": "Check",
+   "label": "Active",
+   "default": "1"
+  },
+  {
+   "fieldname": "supervisor",
+   "fieldtype": "Link",
+   "label": "Supervisor",
+   "options": "SFA Sales Rep",
+   "in_standard_filter": 1
+  },
+  {
+   "fieldname": "territory",
+   "fieldtype": "Link",
+   "label": "Territory",
+   "options": "Territory",
+   "in_standard_filter": 1
+  },
+  {
+   "fieldname": "employee",
+   "fieldtype": "Link",
+   "label": "Employee",
+   "options": "Employee"
+  },
+  {
+   "fieldname": "field_section",
+   "fieldtype": "Section Break",
+   "label": "Field"
+  },
+  {
+   "fieldname": "van_sales",
+   "fieldtype": "Check",
+   "label": "Van Sales",
+   "description": "Sells from a van: orders become Sales Invoices that take stock from the van warehouse."
+  },
+  {
+   "fieldname": "van_warehouse",
+   "fieldtype": "Link",
+   "label": "Van Warehouse",
+   "options": "Warehouse",
+   "depends_on": "eval:doc.van_sales",
+   "mandatory_depends_on": "eval:doc.van_sales"
+  },
+  {
+   "fieldname": "cb_2",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "home_latitude",
+   "fieldtype": "Float",
+   "label": "Start Point Latitude",
+   "precision": "6"
+  },
+  {
+   "fieldname": "home_longitude",
+   "fieldtype": "Float",
+   "label": "Start Point Longitude",
+   "precision": "6"
+  },
+  {
+   "fieldname": "mileage_rate",
+   "fieldtype": "Currency",
+   "label": "Mileage Rate",
+   "options": "currency",
+   "description": "Empty: the rate in settings."
+  },
+  {
+   "fieldname": "currency",
+   "fieldtype": "Link",
+   "label": "Currency",
+   "options": "Currency",
+   "hidden": 1
+  },
+  {
+   "fieldname": "cash_section",
+   "fieldtype": "Section Break",
+   "label": "Cash"
+  },
+  {
+   "fieldname": "cash_in_hand",
+   "fieldtype": "Currency",
+   "label": "Cash In Hand",
+   "options": "currency",
+   "read_only": 1,
+   "description": "Collected in cash and not yet deposited."
+  }
+ ],
+ "index_web_pages_for_search": 1,
+ "links": [],
+ "modified": "2026-12-12 21:00:00.000000",
+ "modified_by": "Administrator",
+ "module": "SFA Setup",
+ "name": "SFA Sales Rep",
+ "naming_rule": "By fieldname",
+ "owner": "Administrator",
+ "permissions": [
+  {
+   "role": "System Manager",
+   "read": 1,
+   "report": 1,
+   "export": 1,
+   "print": 1,
+   "email": 1,
+   "share": 1,
+   "write": 1,
+   "create": 1,
+   "delete": 1
+  },
+  {
+   "role": "SFA Manager",
+   "read": 1,
+   "report": 1,
+   "export": 1,
+   "print": 1,
+   "email": 1,
+   "share": 1,
+   "write": 1,
+   "create": 1,
+   "delete": 1
+  },
+  {
+   "role": "SFA Supervisor",
+   "read": 1,
+   "report": 1,
+   "export": 1,
+   "print": 1,
+   "email": 1,
+   "share": 1,
+   "write": 1,
+   "create": 1
+  },
+  {
+   "role": "SFA Sales Rep",
+   "read": 1,
+   "report": 1,
+   "print": 1,
+   "email": 1
+  },
+  {
+   "role": "SFA Analyst",
+   "read": 1,
+   "report": 1,
+   "print": 1,
+   "email": 1
+  }
+ ],
+ "search_fields": "rep_name,territory",
+ "show_title_field_in_link": 1,
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "states": [],
+ "title_field": "rep_name",
+ "track_changes": 1
+}
