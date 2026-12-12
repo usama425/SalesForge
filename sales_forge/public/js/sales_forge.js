@@ -67,3 +67,7 @@ sales_forge.table = (columns, rows, empty) => {
 		.join("");
 	return `<table class="sf-table"><thead><tr>${head}</tr></thead><tbody>${body}</tbody></table>`;
 };
+
+// Leaflet is global on v14/v15 desks and loaded on demand from v16
+sales_forge.with_leaflet = () =>
+	window.L ? Promise.resolve() : new Promise((resolve) => frappe.require(["leaflet.bundle.js", "leaflet.bundle.css"], resolve));

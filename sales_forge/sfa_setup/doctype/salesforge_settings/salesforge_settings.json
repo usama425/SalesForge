@@ -1,0 +1,245 @@
+{
+ "actions": [],
+ "allow_rename": 0,
+ "creation": "2026-12-12 21:00:00.000000",
+ "doctype": "DocType",
+ "editable_grid": 1,
+ "engine": "InnoDB",
+ "field_order": [
+  "general_tab",
+  "company",
+  "customer_group",
+  "territory",
+  "cb_1",
+  "selling_price_list",
+  "default_warehouse",
+  "delivery_days",
+  "orders_section",
+  "submit_orders",
+  "count_invoices",
+  "cb_2",
+  "allow_order_outside_fence",
+  "geofence_metres",
+  "collections_section",
+  "cash_account",
+  "bank_account",
+  "cb_3",
+  "submit_payments",
+  "cash_limit",
+  "currency",
+  "travel_section",
+  "mileage_rate",
+  "daily_allowance",
+  "cb_4",
+  "odometer_tolerance",
+  "min_visits_for_allowance"
+ ],
+ "fields": [
+  {
+   "fieldname": "general_tab",
+   "fieldtype": "Tab Break",
+   "label": "General"
+  },
+  {
+   "fieldname": "company",
+   "fieldtype": "Link",
+   "label": "Company",
+   "options": "Company"
+  },
+  {
+   "fieldname": "customer_group",
+   "fieldtype": "Link",
+   "label": "Customer Group",
+   "options": "Customer Group",
+   "description": "For customers made from new outlets."
+  },
+  {
+   "fieldname": "territory",
+   "fieldtype": "Link",
+   "label": "Territory",
+   "options": "Territory",
+   "description": "Default territory for new outlets and customers."
+  },
+  {
+   "fieldname": "cb_1",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "selling_price_list",
+   "fieldtype": "Link",
+   "label": "Selling Price List",
+   "options": "Price List",
+   "description": "Used when the customer has no price list of its own."
+  },
+  {
+   "fieldname": "default_warehouse",
+   "fieldtype": "Link",
+   "label": "Warehouse for Orders",
+   "options": "Warehouse"
+  },
+  {
+   "fieldname": "delivery_days",
+   "fieldtype": "Int",
+   "label": "Deliver Orders after (days)",
+   "default": "2"
+  },
+  {
+   "fieldname": "orders_section",
+   "fieldtype": "Section Break",
+   "label": "Orders"
+  },
+  {
+   "fieldname": "submit_orders",
+   "fieldtype": "Check",
+   "label": "Submit Orders from the Field",
+   "description": "Off: field orders stay as draft Sales Orders for the office to check."
+  },
+  {
+   "fieldname": "count_invoices",
+   "fieldtype": "Check",
+   "label": "Count Invoices for Revenue Targets",
+   "default": "1",
+   "description": "Off: submitted Sales Orders count instead."
+  },
+  {
+   "fieldname": "cb_2",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "allow_order_outside_fence",
+   "fieldtype": "Check",
+   "label": "Allow Orders outside the Geo-fence",
+   "description": "Off: a visit checked in away from the outlet can be recorded but not ordered from."
+  },
+  {
+   "fieldname": "geofence_metres",
+   "fieldtype": "Int",
+   "label": "Default Geo-fence (metres)",
+   "default": "150"
+  },
+  {
+   "fieldname": "collections_section",
+   "fieldtype": "Section Break",
+   "label": "Collections"
+  },
+  {
+   "fieldname": "cash_account",
+   "fieldtype": "Link",
+   "label": "Cash Account for Collections",
+   "options": "Account"
+  },
+  {
+   "fieldname": "bank_account",
+   "fieldtype": "Link",
+   "label": "Bank Account for Cheques and Transfers",
+   "options": "Account"
+  },
+  {
+   "fieldname": "cb_3",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "submit_payments",
+   "fieldtype": "Check",
+   "label": "Submit Payment Entries",
+   "description": "Off: collections create draft Payment Entries for the accountant."
+  },
+  {
+   "fieldname": "cash_limit",
+   "fieldtype": "Currency",
+   "label": "Cash a Rep May Hold",
+   "options": "currency",
+   "default": "0",
+   "description": "0: no limit. Above it, the rep must deposit before collecting more cash."
+  },
+  {
+   "fieldname": "currency",
+   "fieldtype": "Link",
+   "label": "Currency",
+   "options": "Currency",
+   "hidden": 1,
+   "fetch_from": "company.default_currency",
+   "read_only": 1
+  },
+  {
+   "fieldname": "travel_section",
+   "fieldtype": "Section Break",
+   "label": "Travel"
+  },
+  {
+   "fieldname": "mileage_rate",
+   "fieldtype": "Currency",
+   "label": "Mileage Rate (per km)",
+   "options": "currency"
+  },
+  {
+   "fieldname": "daily_allowance",
+   "fieldtype": "Currency",
+   "label": "Daily Allowance",
+   "options": "currency"
+  },
+  {
+   "fieldname": "cb_4",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "odometer_tolerance",
+   "fieldtype": "Percent",
+   "label": "Odometer Tolerance over GPS (%)",
+   "default": "10"
+  },
+  {
+   "fieldname": "min_visits_for_allowance",
+   "fieldtype": "Int",
+   "label": "Visits Needed for the Daily Allowance",
+   "default": "1"
+  }
+ ],
+ "index_web_pages_for_search": 1,
+ "issingle": 1,
+ "links": [],
+ "modified": "2026-12-12 21:00:00.000000",
+ "modified_by": "Administrator",
+ "module": "SFA Setup",
+ "name": "SalesForge Settings",
+ "owner": "Administrator",
+ "permissions": [
+  {
+   "role": "System Manager",
+   "read": 1,
+   "print": 1,
+   "email": 1,
+   "share": 1,
+   "write": 1
+  },
+  {
+   "role": "SFA Manager",
+   "read": 1,
+   "print": 1,
+   "email": 1,
+   "share": 1,
+   "write": 1
+  },
+  {
+   "role": "SFA Supervisor",
+   "read": 1,
+   "print": 1,
+   "email": 1
+  },
+  {
+   "role": "SFA Sales Rep",
+   "read": 1,
+   "print": 1,
+   "email": 1
+  },
+  {
+   "role": "SFA Analyst",
+   "read": 1,
+   "print": 1,
+   "email": 1
+  }
+ ],
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "states": []
+}
