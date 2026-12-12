@@ -1,0 +1,47 @@
+/* SalesForge desk styles */
+.sf-kpis { display: grid; grid-template-columns: repeat(auto-fill, minmax(165px, 1fr)); gap: 12px; margin-bottom: 18px; }
+.sf-kpi { display: block; padding: 14px 16px; border-radius: 10px; background: var(--card-bg); border: 1px solid var(--border-color); color: var(--text-color); text-decoration: none !important; }
+a.sf-kpi[href]:hover { border-color: var(--primary); }
+.sf-kpi-value { font-size: 20px; font-weight: 700; line-height: 1.2; }
+.sf-kpi-label { font-size: 12px; color: var(--text-muted); margin-top: 4px; }
+.sf-kpi.green .sf-kpi-value { color: var(--green-600); }
+.sf-kpi.orange .sf-kpi-value { color: var(--orange-600); }
+.sf-kpi.red .sf-kpi-value { color: var(--red-600); }
+.sf-kpi.blue .sf-kpi-value { color: var(--blue-600); }
+.sf-panel { background: var(--card-bg); border: 1px solid var(--border-color); border-radius: 10px; padding: 14px 16px; margin-bottom: 16px; }
+.sf-panel h5 { margin: 0 0 10px; font-weight: 600; }
+.sf-table { width: 100%; font-size: 12.5px; }
+.sf-table th { color: var(--text-muted); font-weight: 500; padding: 6px 8px; border-bottom: 1px solid var(--border-color); }
+.sf-table td { padding: 6px 8px; border-bottom: 1px solid var(--border-color); vertical-align: top; }
+.sf-table .num { text-align: right; white-space: nowrap; }
+.sf-grid-2 { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; }
+.sf-grid-3 { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; }
+@media (max-width: 900px) { .sf-grid-2, .sf-grid-3 { grid-template-columns: 1fr; } }
+.sf-muted { color: var(--text-muted); }
+.sf-empty { color: var(--text-muted); padding: 18px; text-align: center; }
+.sf-pass { color: var(--green-600); font-weight: 600; }
+.sf-fail { color: var(--red-600); font-weight: 600; }
+.sf-plan td { padding: 3px 10px 3px 0; }
+.sf-plan th { padding: 3px 10px 3px 0; color: var(--text-muted); font-weight: 500; }
+.sf-progress { height: 8px; border-radius: 4px; background: var(--subtle-fg); overflow: hidden; }
+.sf-progress > div { height: 100%; background: var(--primary); }
+.sf-progress.green > div { background: var(--green-500); }
+.sf-progress.orange > div { background: var(--orange-500); }
+.sf-progress.red > div { background: var(--red-500); }
+/* field app: big touch targets */
+.sf-field { max-width: 640px; margin: 0 auto; }
+.sf-field .sf-card { background: var(--card-bg); border: 1px solid var(--border-color); border-radius: 12px; padding: 14px 16px; margin-bottom: 12px; }
+.sf-field .sf-card h4 { margin: 0 0 6px; font-size: 16px; font-weight: 700; }
+.sf-field .btn-lg { width: 100%; padding: 12px; font-size: 16px; margin-top: 8px; }
+.sf-field .sf-stop { display: flex; justify-content: space-between; align-items: center; padding: 10px 0; border-bottom: 1px solid var(--border-color); }
+.sf-field .sf-stop:last-child { border-bottom: none; }
+.sf-field .sf-seq { display: inline-block; width: 26px; height: 26px; line-height: 26px; text-align: center; border-radius: 13px; background: var(--subtle-fg); font-weight: 700; margin-right: 8px; }
+.sf-field .sf-stop.done .sf-seq { background: var(--green-100, #dcfce7); color: var(--green-700, #15803d); }
+.sf-field .sf-line { display: grid; grid-template-columns: 1fr 70px 90px; gap: 8px; align-items: center; padding: 6px 0; border-bottom: 1px dashed var(--border-color); }
+.sf-field .sf-line input { width: 100%; text-align: right; }
+.sf-field .sf-free { color: var(--green-600); font-size: 12px; }
+.sf-field .sf-total { font-size: 18px; font-weight: 700; text-align: right; margin-top: 8px; }
+.sf-map { height: 560px; border-radius: 10px; border: 1px solid var(--border-color); }
+.sf-legend span { display: inline-block; margin-right: 14px; font-size: 12px; }
+.sf-legend i { display: inline-block; width: 10px; height: 10px; border-radius: 5px; margin-right: 4px; vertical-align: middle; }
+.sf-rank { font-size: 20px; font-weight: 700; color: var(--text-muted); width: 36px; }
