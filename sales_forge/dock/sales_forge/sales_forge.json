@@ -1,0 +1,55 @@
+{
+ "app": "sales_forge",
+ "creation": "2026-12-12 21:00:00.000000",
+ "docstatus": 0,
+ "doctype": "Dock",
+ "idx": 0,
+ "modified": "2026-12-12 21:00:00.000000",
+ "modified_by": "Administrator",
+ "name": "sales_forge",
+ "owner": "Administrator",
+ "standard": 1,
+ "user": "",
+ "items": [
+  {
+   "added": 0,
+   "hidden": 0,
+   "link_type": "Sidebar",
+   "icon": "smartphone",
+   "link_to": "SFA Visits",
+   "title": "Field"
+  },
+  {
+   "added": 0,
+   "hidden": 0,
+   "link_type": "Sidebar",
+   "icon": "route",
+   "link_to": "SFA Beats",
+   "title": "Beats"
+  },
+  {
+   "added": 0,
+   "hidden": 0,
+   "link_type": "Sidebar",
+   "icon": "shopping-cart",
+   "link_to": "SFA Orders",
+   "title": "Orders"
+  },
+  {
+   "added": 0,
+   "hidden": 0,
+   "link_type": "Sidebar",
+   "icon": "target",
+   "link_to": "SFA Targets",
+   "title": "Targets"
+  },
+  {
+   "added": 0,
+   "hidden": 0,
+   "link_type": "Sidebar",
+   "icon": "settings",
+   "link_to": "SFA Setup",
+   "title": "Setup"
+  }
+ ]
+}
