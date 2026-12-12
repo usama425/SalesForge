@@ -1,0 +1,34 @@
+{
+ "add_total_row": 0,
+ "columns": [],
+ "creation": "2026-12-12 21:00:00.000000",
+ "disabled": 0,
+ "docstatus": 0,
+ "doctype": "Report",
+ "filters": [],
+ "idx": 0,
+ "is_standard": "Yes",
+ "modified": "2026-12-12 21:00:00.000000",
+ "modified_by": "Administrator",
+ "module": "SFA Targets",
+ "name": "SFA Travel Claims",
+ "owner": "Administrator",
+ "prepared_report": 0,
+ "ref_doctype": "SFA Travel Claim",
+ "report_name": "SFA Travel Claims",
+ "report_type": "Script Report",
+ "roles": [
+  {
+   "role": "System Manager"
+  },
+  {
+   "role": "SFA Manager"
+  },
+  {
+   "role": "SFA Supervisor"
+  },
+  {
+   "role": "SFA Analyst"
+  }
+ ]
+}
