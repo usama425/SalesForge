@@ -1,0 +1,252 @@
+{
+ "actions": [],
+ "allow_rename": 0,
+ "autoname": "format:INC-{sales_rep}-{month}",
+ "creation": "2026-12-12 21:00:00.000000",
+ "doctype": "DocType",
+ "editable_grid": 1,
+ "engine": "InnoDB",
+ "field_order": [
+  "sales_rep",
+  "month",
+  "target",
+  "incentive_plan",
+  "cb_1",
+  "status",
+  "amount",
+  "currency",
+  "kpi_section",
+  "revenue_pct",
+  "visits_pct",
+  "cb_2",
+  "new_outlets_pct",
+  "collection_pct",
+  "cb_3",
+  "weighted_pct",
+  "strike_rate",
+  "payout_section",
+  "base_amount",
+  "payout_pct",
+  "cb_4",
+  "gated",
+  "approved_by",
+  "paid_on"
+ ],
+ "fields": [
+  {
+   "fieldname": "sales_rep",
+   "fieldtype": "Link",
+   "label": "Sales Rep",
+   "options": "SFA Sales Rep",
+   "reqd": 1,
+   "in_list_view": 1,
+   "in_standard_filter": 1
+  },
+  {
+   "fieldname": "month",
+   "fieldtype": "Date",
+   "label": "Month",
+   "reqd": 1,
+   "in_list_view": 1,
+   "in_standard_filter": 1
+  },
+  {
+   "fieldname": "target",
+   "fieldtype": "Link",
+   "label": "Target",
+   "options": "SFA Target",
+   "reqd": 1
+  },
+  {
+   "fieldname": "incentive_plan",
+   "fieldtype": "Link",
+   "label": "Incentive Plan",
+   "options": "SFA Incentive Plan",
+   "reqd": 1
+  },
+  {
+   "fieldname": "cb_1",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "status",
+   "fieldtype": "Select",
+   "label": "Status",
+   "options": "Draft\nApproved\nPaid",
+   "default": "Draft",
+   "read_only": 1,
+   "in_list_view": 1,
+   "in_standard_filter": 1,
+   "bold": 1
+  },
+  {
+   "fieldname": "amount",
+   "fieldtype": "Currency",
+   "label": "Amount",
+   "options": "currency",
+   "read_only": 1,
+   "bold": 1,
+   "in_list_view": 1
+  },
+  {
+   "fieldname": "currency",
+   "fieldtype": "Link",
+   "label": "Currency",
+   "options": "Currency",
+   "hidden": 1
+  },
+  {
+   "fieldname": "kpi_section",
+   "fieldtype": "Section Break",
+   "label": "Achievement"
+  },
+  {
+   "fieldname": "revenue_pct",
+   "fieldtype": "Percent",
+   "label": "Revenue",
+   "read_only": 1
+  },
+  {
+   "fieldname": "visits_pct",
+   "fieldtype": "Percent",
+   "label": "Visits",
+   "read_only": 1
+  },
+  {
+   "fieldname": "cb_2",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "new_outlets_pct",
+   "fieldtype": "Percent",
+   "label": "New Outlets",
+   "read_only": 1
+  },
+  {
+   "fieldname": "collection_pct",
+   "fieldtype": "Percent",
+   "label": "Collections",
+   "read_only": 1
+  },
+  {
+   "fieldname": "cb_3",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "weighted_pct",
+   "fieldtype": "Percent",
+   "label": "Weighted",
+   "read_only": 1,
+   "bold": 1
+  },
+  {
+   "fieldname": "strike_rate",
+   "fieldtype": "Percent",
+   "label": "Strike Rate",
+   "read_only": 1
+  },
+  {
+   "fieldname": "payout_section",
+   "fieldtype": "Section Break",
+   "label": "Payout"
+  },
+  {
+   "fieldname": "base_amount",
+   "fieldtype": "Currency",
+   "label": "Base Amount",
+   "options": "currency",
+   "read_only": 1
+  },
+  {
+   "fieldname": "payout_pct",
+   "fieldtype": "Percent",
+   "label": "Payout %",
+   "read_only": 1
+  },
+  {
+   "fieldname": "cb_4",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "gated",
+   "fieldtype": "Check",
+   "label": "Gate Missed",
+   "read_only": 1
+  },
+  {
+   "fieldname": "approved_by",
+   "fieldtype": "Link",
+   "label": "Approved By",
+   "options": "User",
+   "read_only": 1
+  },
+  {
+   "fieldname": "paid_on",
+   "fieldtype": "Date",
+   "label": "Paid On",
+   "read_only": 1
+  }
+ ],
+ "index_web_pages_for_search": 1,
+ "links": [],
+ "modified": "2026-12-12 21:00:00.000000",
+ "modified_by": "Administrator",
+ "module": "SFA Targets",
+ "name": "SFA Incentive Statement",
+ "owner": "Administrator",
+ "permissions": [
+  {
+   "role": "System Manager",
+   "read": 1,
+   "report": 1,
+   "export": 1,
+   "print": 1,
+   "email": 1,
+   "share": 1,
+   "write": 1,
+   "create": 1,
+   "delete": 1
+  },
+  {
+   "role": "SFA Manager",
+   "read": 1,
+   "report": 1,
+   "export": 1,
+   "print": 1,
+   "email": 1,
+   "share": 1,
+   "write": 1,
+   "create": 1,
+   "delete": 1
+  },
+  {
+   "role": "SFA Supervisor",
+   "read": 1,
+   "report": 1,
+   "export": 1,
+   "print": 1,
+   "email": 1,
+   "share": 1,
+   "write": 1
+  },
+  {
+   "role": "SFA Sales Rep",
+   "read": 1,
+   "report": 1,
+   "print": 1,
+   "email": 1
+  },
+  {
+   "role": "SFA Analyst",
+   "read": 1,
+   "report": 1,
+   "print": 1,
+   "email": 1
+  }
+ ],
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "states": [],
+ "title_field": "sales_rep",
+ "track_changes": 1
+}

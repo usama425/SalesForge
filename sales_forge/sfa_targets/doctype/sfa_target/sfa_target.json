@@ -1,0 +1,243 @@
+{
+ "actions": [],
+ "allow_rename": 0,
+ "autoname": "format:TGT-{sales_rep}-{month}",
+ "creation": "2026-12-12 21:00:00.000000",
+ "doctype": "DocType",
+ "editable_grid": 1,
+ "engine": "InnoDB",
+ "field_order": [
+  "sales_rep",
+  "month",
+  "incentive_plan",
+  "currency",
+  "cb_1",
+  "overall_achievement",
+  "strike_rate",
+  "last_computed",
+  "targets_section",
+  "revenue_target",
+  "visits_target",
+  "cb_2",
+  "new_outlets_target",
+  "collection_target",
+  "achieved_section",
+  "revenue_achieved",
+  "visits_achieved",
+  "cb_3",
+  "new_outlets_achieved",
+  "collection_achieved",
+  "cb_4",
+  "productive_visits",
+  "lines_sold",
+  "item_groups_section",
+  "item_groups"
+ ],
+ "fields": [
+  {
+   "fieldname": "sales_rep",
+   "fieldtype": "Link",
+   "label": "Sales Rep",
+   "options": "SFA Sales Rep",
+   "reqd": 1,
+   "in_list_view": 1,
+   "in_standard_filter": 1
+  },
+  {
+   "fieldname": "month",
+   "fieldtype": "Date",
+   "label": "Month",
+   "reqd": 1,
+   "in_list_view": 1,
+   "in_standard_filter": 1,
+   "description": "Any day in the month."
+  },
+  {
+   "fieldname": "incentive_plan",
+   "fieldtype": "Link",
+   "label": "Incentive Plan",
+   "options": "SFA Incentive Plan"
+  },
+  {
+   "fieldname": "currency",
+   "fieldtype": "Link",
+   "label": "Currency",
+   "options": "Currency",
+   "hidden": 1
+  },
+  {
+   "fieldname": "cb_1",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "overall_achievement",
+   "fieldtype": "Percent",
+   "label": "Weighted Achievement",
+   "read_only": 1,
+   "bold": 1,
+   "in_list_view": 1
+  },
+  {
+   "fieldname": "strike_rate",
+   "fieldtype": "Percent",
+   "label": "Strike Rate",
+   "read_only": 1
+  },
+  {
+   "fieldname": "last_computed",
+   "fieldtype": "Datetime",
+   "label": "Last Computed",
+   "read_only": 1
+  },
+  {
+   "fieldname": "targets_section",
+   "fieldtype": "Section Break",
+   "label": "Targets"
+  },
+  {
+   "fieldname": "revenue_target",
+   "fieldtype": "Currency",
+   "label": "Revenue Target",
+   "options": "currency"
+  },
+  {
+   "fieldname": "visits_target",
+   "fieldtype": "Int",
+   "label": "Visits Target"
+  },
+  {
+   "fieldname": "cb_2",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "new_outlets_target",
+   "fieldtype": "Int",
+   "label": "New Outlets Target"
+  },
+  {
+   "fieldname": "collection_target",
+   "fieldtype": "Currency",
+   "label": "Collection Target",
+   "options": "currency"
+  },
+  {
+   "fieldname": "achieved_section",
+   "fieldtype": "Section Break",
+   "label": "Achieved"
+  },
+  {
+   "fieldname": "revenue_achieved",
+   "fieldtype": "Currency",
+   "label": "Revenue Achieved",
+   "options": "currency",
+   "read_only": 1
+  },
+  {
+   "fieldname": "visits_achieved",
+   "fieldtype": "Int",
+   "label": "Visits Achieved",
+   "read_only": 1
+  },
+  {
+   "fieldname": "cb_3",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "new_outlets_achieved",
+   "fieldtype": "Int",
+   "label": "New Outlets Achieved",
+   "read_only": 1
+  },
+  {
+   "fieldname": "collection_achieved",
+   "fieldtype": "Currency",
+   "label": "Collection Achieved",
+   "options": "currency",
+   "read_only": 1
+  },
+  {
+   "fieldname": "cb_4",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "productive_visits",
+   "fieldtype": "Int",
+   "label": "Productive Visits",
+   "read_only": 1
+  },
+  {
+   "fieldname": "lines_sold",
+   "fieldtype": "Int",
+   "label": "Lines Sold",
+   "read_only": 1
+  },
+  {
+   "fieldname": "item_groups_section",
+   "fieldtype": "Section Break",
+   "label": "Item Group Targets",
+   "collapsible": 1
+  },
+  {
+   "fieldname": "item_groups",
+   "fieldtype": "Table",
+   "label": "Item Groups",
+   "options": "SFA Target Item Group"
+  }
+ ],
+ "index_web_pages_for_search": 1,
+ "links": [],
+ "modified": "2026-12-12 21:00:00.000000",
+ "modified_by": "Administrator",
+ "module": "SFA Targets",
+ "name": "SFA Target",
+ "owner": "Administrator",
+ "permissions": [
+  {
+   "role": "System Manager",
+   "read": 1,
+   "report": 1,
+   "export": 1,
+   "print": 1,
+   "email": 1,
+   "share": 1,
+   "write": 1,
+   "create": 1,
+   "delete": 1
+  },
+  {
+   "role": "SFA Manager",
+   "read": 1,
+   "report": 1,
+   "export": 1,
+   "print": 1,
+   "email": 1,
+   "share": 1,
+   "write": 1,
+   "create": 1,
+   "delete": 1
+  },
+  {
+   "role": "SFA Supervisor",
+   "read": 1,
+   "report": 1,
+   "export": 1,
+   "print": 1,
+   "email": 1,
+   "share": 1,
+   "write": 1,
+   "create": 1
+  },
+  {
+   "role": "SFA Analyst",
+   "read": 1,
+   "report": 1,
+   "print": 1,
+   "email": 1
+  }
+ ],
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "states": [],
+ "title_field": "sales_rep",
+ "track_changes": 1
+}

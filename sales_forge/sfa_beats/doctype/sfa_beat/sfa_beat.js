@@ -28,7 +28,7 @@ sales_forge.route_map = (wrap, load) => {
 			return;
 		}
 		const map = L.map(wrap.find(".sf-map")[0]);
-		L.tileLayer(frappe.utils.map_defaults.tiles, frappe.utils.map_defaults.options).addTo(map);
+		sales_forge.tiles().addTo(map);
 		const line = [];
 		if (data.start) {
 			line.push(data.start);
@@ -36,7 +36,7 @@ sales_forge.route_map = (wrap, load) => {
 		}
 		data.points.forEach((p) => {
 			line.push([p.lat, p.lng]);
-			L.marker([p.lat, p.lng]).addTo(map).bindTooltip(`${p.seq}. ${sales_forge.e(p.label || p.name)}`);
+			L.circleMarker([p.lat, p.lng], { radius: 6, color: "#c2410c", fillOpacity: 0.8 }).addTo(map).bindTooltip(`${p.seq}. ${sales_forge.e(p.label || p.name)}`);
 		});
 		L.polyline(line, { color: "#c2410c", weight: 3 }).addTo(map);
 		map.fitBounds(L.latLngBounds(line), { padding: [20, 20] });
