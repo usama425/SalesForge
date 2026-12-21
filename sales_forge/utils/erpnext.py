@@ -203,16 +203,14 @@ def make_order(visit, rep, outlet, priced: dict) -> object:
 		doc.update(
 			{"transaction_date": day, "delivery_date": add_days(day, cint(setting("delivery_days") or 2))}
 		)
-	rows = []
-	for line in priced["lines"]:
-		rows.append(
-			doc.append("items", {"item_code": line["item_code"], "qty": line["qty"], "warehouse": warehouse})
+
+	def add_item(line):
+		return doc.append(
+			"items", {"item_code": line["item_code"], "qty": line["qty"], "warehouse": warehouse}
 		)
-	free_rows = []
-	for free in priced["free"]:
-		free_rows.append(
-			doc.append("items", {"item_code": free["item_code"], "qty": free["qty"], "warehouse": warehouse})
-		)
+
+	rows = [add_item(line) for line in priced["lines"]]
+	free_rows = [add_item(free) for free in priced["free"]]
 	if not van:
 		for row in doc.items:
 			row.delivery_date = doc.delivery_date
